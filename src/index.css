@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #00288E;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1E40AF;
+  --color-light-on-primary-container: #A8B8FF;
+  --color-light-secondary: #A73A00;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FD651E;
+  --color-light-on-secondary-container: #571A00;
+  --color-light-tertiary: #611E00;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-background: #FBF8FF;
+  --color-light-on-background: #1A1B22;
+  --color-light-surface: #FBF8FF;
+  --color-light-surface-dim: #DAD9E3;
+  --color-light-surface-bright: #FBF8FF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F4F2FC;
+  --color-light-surface-container: #EEEDF7;
+  --color-light-surface-container-high: #E8E7F1;
+  --color-light-surface-container-highest: #E3E1EB;
+  --color-light-on-surface: #1A1B22;
+  --color-light-surface-variant: #E1E1F2;
+  --color-light-on-surface-variant: #444653;
+  --color-light-outline: #757684;
+  --color-light-outline-variant: #C4C5D5;
+  --color-light-inverse-surface: #2F3037;
+  --color-light-inverse-on-surface: #F1F0FA;
+
+  --font-display: "Playfair", Georgia, serif;
+  --font-headline: "Playfair", Georgia, serif;
+  --font-title: "Poppins", sans-serif;
+  --font-body: "Poppins", sans-serif;
+  --font-label: "Spline Sans Mono", monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
